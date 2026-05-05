@@ -1,0 +1,2 @@
+This is Lovina's practice project
+Learning Git step by step
