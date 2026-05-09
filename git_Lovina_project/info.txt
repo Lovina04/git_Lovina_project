@@ -1,3 +1,4 @@
 This is Lovina's practice project
 Learning Git step by step
 Learning Linux command will help you to understand git
+ Learning sync between git Bash and Github
